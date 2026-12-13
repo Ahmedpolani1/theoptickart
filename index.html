@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Optic Kart — The Vision Kart | Sunglasses, Optical Frames &amp; Contact Lenses</title>
+  <meta name="description" content="Shop UV400 polarized sunglasses, prescription-ready optical frames, and authentic Dahab & Optiano contact lenses at Optic Kart — The Vision Kart. Nationwide delivery across Pakistan.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom Optic Kart Theme -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/jpeg" href="img/logo.jpg">
+</head>
+<body>
+
+  <!-- ==================== ANNOUNCEMENT TOPBAR ==================== -->
+  <div class="ok-topbar">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <div>
+        <i class="bi bi-truck me-1"></i> Free Nationwide Delivery on orders above <strong>PKR 3,500</strong> &middot; Use code <strong>OPTIC10</strong> for 10% off
+      </div>
+      <div class="d-none d-md-flex align-items-center gap-3">
+        <a href="tel:+923308522457"><i class="bi bi-telephone-fill me-1"></i>+92 330 8522457</a>
+        <a href="https://www.instagram.com/theoptickart/" target="_blank" rel="noopener"><i class="bi bi-instagram me-1"></i>@theoptickart</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY NAVBAR ==================== -->
+  <nav class="navbar navbar-expand-lg sticky-top ok-navbar">
+    <div class="container">
+      <a class="navbar-brand ok-brand-wrap" href="index.html">
+        <img src="img/logo.jpg" alt="Optic Kart Logo" class="ok-logo-img">
+        <span class="ok-brand-text">
+          <span class="ok-brand-name">OPTIC KART</span>
+          <span class="ok-brand-tag">The Vision Kart</span>
+        </span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <a href="https://www.instagram.com/theoptickart/" target="_blank" rel="noopener" class="ok-icon-btn d-none d-sm-inline-flex" title="Follow @theoptickart on Instagram">
+          <i class="bi bi-instagram"></i>
+        </a>
+        <button type="button" class="ok-icon-btn" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-label="Open shopping cart">
+          <i class="bi bi-bag"></i>
+          <span class="ok-cart-badge js-cart-count d-none">0</span>
+        </button>
+        <button class="navbar-toggler border-0 ms-1" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#shop">Shop All</a></li>
+          <li class="nav-item"><a class="nav-link js-jump-category" data-category="sunglasses" href="#shop">Sunglasses</a></li>
+          <li class="nav-item"><a class="nav-link js-jump-category" data-category="optical" href="#shop">Optical Frames</a></li>
+          <li class="nav-item"><a class="nav-link js-jump-category" data-category="lenses" href="#shop">Contact Lenses</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About &amp; Policies</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO BANNER CAROUSEL ==================== -->
+  <section class="ok-hero" aria-label="Featured Eyewear Campaigns">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5500">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="ok-hero-slide" style="background-image: url('img/banner-hero-1.jpg');">
+            <div class="container">
+              <div class="ok-hero-content">
+                <span class="ok-hero-eyebrow"><i class="bi bi-sparkles"></i> New 2026 Collection</span>
+                <h1 class="ok-hero-title">Clarity Crafted for Modern Vision.</h1>
+                <p class="ok-hero-lead">
+                  Discover UV400 polarized sunglasses, ultra-light optical frames, and authentic Dahab &amp; Optiano contact lenses — curated by Optic Kart for everyday comfort and timeless style.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                  <a href="#shop" class="btn btn-ok-gold">Shop Collection <i class="bi bi-arrow-right ms-1"></i></a>
+                  <a href="#shop" class="btn btn-outline-light rounded-pill px-4 fw-semibold js-jump-category" data-category="sunglasses">Explore Sunglasses</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="ok-hero-slide" style="background-image: url('img/banner-hero-2.jpg');">
+            <div class="container">
+              <div class="ok-hero-content">
+                <span class="ok-hero-eyebrow"><i class="bi bi-eyeglasses"></i> Optical &amp; Blue-Cut Studio</span>
+                <h2 class="ok-hero-title">Featherlight Frames. Multi-Color Editions.</h2>
+                <p class="ok-hero-lead">
+                  From executive Porsche-inspired double bridges to Korean minimalist gold wires — pick your favorite color and upgrade to anti-glare Blue-Cut or custom prescription lenses.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                  <a href="#shop" class="btn btn-ok-gold js-jump-category" data-category="optical">Browse Optical Frames <i class="bi bi-arrow-right ms-1"></i></a>
+                  <a href="https://wa.me/923308522457?text=Hi%20Optic%20Kart!%20I%20need%20help%20choosing%20an%20optical%20frame." target="_blank" rel="noopener" class="btn btn-outline-light rounded-pill px-4 fw-semibold">
+                    <i class="bi bi-whatsapp me-1"></i> Ask an Optician
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <div class="ok-hero-slide" style="background-image: url('img/banner-promo-lenses.jpg');">
+            <div class="container">
+              <div class="ok-hero-content">
+                <span class="ok-hero-eyebrow"><i class="bi bi-droplet-half"></i> Breathable Hydrogel Lenses</span>
+                <h2 class="ok-hero-title">Luminous Shades. All-Day Hydration.</h2>
+                <p class="ok-hero-lead">
+                  Shop authentic FDA &amp; CE certified Optiano See Clear, luxury Dahab soft contact lenses, and natural multi-tone colored lens collections with complimentary travel cases.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                  <a href="#shop" class="btn btn-ok-gold js-jump-category" data-category="lenses">Shop Contact Lenses <i class="bi bi-arrow-right ms-1"></i></a>
+                  <a href="about.html#policies" class="btn btn-outline-light rounded-pill px-4 fw-semibold">Lens Care &amp; Safety</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ==================== VALUE PROPOSITION / TRUST STRIP ==================== -->
+  <section class="ok-trust-strip" aria-label="Store Guarantees">
+    <div class="container">
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-2">
+        <div class="col">
+          <div class="ok-trust-item">
+            <div class="ok-trust-icon"><i class="bi bi-sun"></i></div>
+            <div>
+              <h6>UV400 &amp; Polarized</h6>
+              <p>Verified sun glare protection</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="ok-trust-item">
+            <div class="ok-trust-icon"><i class="bi bi-eyeglasses"></i></div>
+            <div>
+              <h6>Blue-Cut &amp; Rx Ready</h6>
+              <p>Custom lens fitting available</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="ok-trust-item">
+            <div class="ok-trust-icon"><i class="bi bi-truck"></i></div>
+            <div>
+              <h6>Nationwide COD</h6>
+              <p>2–4 working days across Pakistan</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="ok-trust-item">
+            <div class="ok-trust-icon"><i class="bi bi-arrow-repeat"></i></div>
+            <div>
+              <h6>7-Day Easy Exchange</h6>
+              <p>Simple returns on unused frames</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SHOP BY CATEGORY ==================== -->
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <span class="ok-section-eyebrow">Curated Collections</span>
+        <h2 class="ok-section-title">Shop by Category</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <a href="#shop" class="ok-cat-card js-jump-category" data-category="sunglasses">
+            <img src="img/product3.jpeg" alt="Designer Polarized Sunglasses Collection">
+            <div class="ok-cat-overlay">
+              <span class="ok-cat-count">6 Styles</span>
+              <h4>Polarized Sunglasses</h4>
+              <span class="ok-cat-link">Explore Shades <i class="bi bi-arrow-right ms-1"></i></span>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="#shop" class="ok-cat-card js-jump-category" data-category="optical">
+            <img src="img/product7img1.jpeg" alt="Multi-Color Optical & Blue-Light Frames">
+            <div class="ok-cat-overlay">
+              <span class="ok-cat-count">6 Multi-Color Frames</span>
+              <h4>Optical &amp; Blue-Cut</h4>
+              <span class="ok-cat-link">View All Colors <i class="bi bi-arrow-right ms-1"></i></span>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="#shop" class="ok-cat-card js-jump-category" data-category="lenses">
+            <img src="img/dahab lense.jpeg" alt="Dahab, Optiano & Colored Contact Lenses">
+            <div class="ok-cat-overlay">
+              <span class="ok-cat-count">4 Authentic Lines</span>
+              <h4>Contact Lenses</h4>
+              <span class="ok-cat-link">Discover Shades <i class="bi bi-arrow-right ms-1"></i></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== COMPLETE PRODUCT CATALOG ==================== -->
+  <section id="shop" class="py-5 bg-white border-top border-bottom">
+    <div class="container">
+      <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 mb-4">
+        <div>
+          <span class="ok-section-eyebrow">The Vision Kart Catalogue</span>
+          <h2 class="ok-section-title mb-1">Explore All Eyewear &amp; Lenses</h2>
+          <p class="text-muted mb-0 small" id="catalogResultCount">Showing 16 of 16 products</p>
+        </div>
+
+        <!-- Search & Sort -->
+        <div class="d-flex flex-wrap gap-2 align-items-center">
+          <div class="ok-search-wrap">
+            <i class="bi bi-search"></i>
+            <input type="search" id="catalogSearch" class="form-control form-control-sm" placeholder="Search frames, brands, SKU..." style="min-width: 220px;">
+          </div>
+          <select id="catalogSort" class="form-select form-select-sm rounded-pill" style="width: auto; min-width: 170px;" aria-label="Sort products">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Product category filters">
+        <button type="button" class="ok-filter-btn active js-cat-filter" data-category="all">All Products (16)</button>
+        <button type="button" class="ok-filter-btn js-cat-filter" data-category="sunglasses"><i class="bi bi-sunglasses me-1"></i>Sunglasses (6)</button>
+        <button type="button" class="ok-filter-btn js-cat-filter" data-category="optical"><i class="bi bi-eyeglasses me-1"></i>Optical Frames (6)</button>
+        <button type="button" class="ok-filter-btn js-cat-filter" data-category="lenses"><i class="bi bi-eye me-1"></i>Contact Lenses (4)</button>
+      </div>
+
+      <!-- Dynamic Product Grid -->
+      <div class="row g-4" id="productGrid">
+        <!-- Populated dynamically by js/app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MID-PAGE PROMOTIONAL BANNER ==================== -->
+  <section class="py-5">
+    <div class="container">
+      <div class="ok-promo-banner" style="background-image: url('img/banner-promo-lenses.jpg');">
+        <div class="ok-promo-inner">
+          <span class="ok-hero-eyebrow"><i class="bi bi-award"></i> Authentic Sealed Stock</span>
+          <h2 class="font-serif display-6 fw-bold mb-3 text-white">Upgrade Your Everyday Vision with Optiano &amp; Dahab</h2>
+          <p class="mb-4 text-white-50">
+            Every contact lens pair ships sterile, sealed, and accompanied by a complimentary storage case. Need help matching a shade or prescription power? Our team responds instantly on WhatsApp.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="product.html?id=dahab-soft-contact-lenses" class="btn btn-ok-gold">Shop Dahab Lenses</a>
+            <a href="product.html?id=optiano-see-clear-contact-lenses" class="btn btn-outline-light rounded-pill px-4 fw-semibold">Shop Optiano HD</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== HOW OPTIC KART WORKS (OPERATIONS & TRUST) ==================== -->
+  <section class="py-5 bg-white border-top border-bottom">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="ok-section-eyebrow">Why Choose Optic Kart</span>
+        <h2 class="ok-section-title">From Discovery to Your Doorstep</h2>
+        <p class="text-muted mx-auto" style="max-width: 620px;">
+          We combine curated boutique eyewear with transparent pricing, WhatsApp optician guidance, and verified nationwide fulfilment.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="p-4 rounded-4 border h-100 bg-light bg-opacity-50">
+            <div class="ok-trust-icon mb-3"><i class="bi bi-layers"></i></div>
+            <h5 class="fw-bold">1. Pick Your Frame &amp; Finish</h5>
+            <p class="text-muted small mb-0">
+              Preview multi-color optical frames and real-eye contact lens shades directly on each product page slider. Choose frame-only, Blue-Cut, or prescription lens fitting.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 rounded-4 border h-100 bg-light bg-opacity-50">
+            <div class="ok-trust-icon mb-3"><i class="bi bi-shield-check"></i></div>
+            <h5 class="fw-bold">2. Quality &amp; Optical Inspection</h5>
+            <p class="text-muted small mb-0">
+              Every pair undergoes hinge tension, UV400 lens clarity, and sterile seal inspection before packing inside hard protective boxes and microfiber cloths.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 rounded-4 border h-100 bg-light bg-opacity-50">
+            <div class="ok-trust-icon mb-3"><i class="bi bi-box-seam"></i></div>
+            <h5 class="fw-bold">3. Fast Delivery &amp; WhatsApp Care</h5>
+            <p class="text-muted small mb-0">
+              Dispatched within 24 hours via tracked courier across Pakistan (2–4 working days) with Cash on Delivery and live order tracking support on WhatsApp.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FREQUENTLY ASKED QUESTIONS ==================== -->
+  <section id="faqs" class="py-5">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+        <div class="col-lg-5">
+          <span class="ok-section-eyebrow">Customer Support</span>
+          <h2 class="ok-section-title mb-3">Frequently Asked Questions</h2>
+          <p class="text-muted mb-4">
+            Have a question about prescription power, Blue-Cut screen protection, contact lens hygiene, or exchanges? Find quick answers here or message us directly.
+          </p>
+          <div class="p-4 rounded-4 bg-ok-primary text-white">
+            <h6 class="fw-bold text-ok-gold text-uppercase small mb-2">Need Personal Styling Help?</h6>
+            <p class="small mb-3 text-white-50">Send us a quick message on WhatsApp and we will recommend frames for your face shape.</p>
+            <a href="https://wa.me/923308522457?text=Assalam-o-Alaikum%20Optic%20Kart!%20I%20need%20help%20choosing%20eyewear." target="_blank" rel="noopener" class="btn btn-ok-gold btn-sm">
+              <i class="bi bi-whatsapp me-1"></i> Chat on +92 330 8522457
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="accordion ok-accordion" id="homeFaqAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  Can I add prescription or Blue-Cut lenses to optical frames?
+                </button>
+              </h3>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#homeFaqAccordion">
+                <div class="accordion-body small text-muted">
+                  Yes! Every optical frame in our catalogue supports zero-power Blue-Cut anti-glare lenses (+PKR 1,200) and custom Single Vision prescription lenses (+PKR 1,800). Simply select your package on the product page and share your prescription slip via checkout notes or WhatsApp.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  How long does delivery take and what are the shipping charges?
+                </button>
+              </h3>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#homeFaqAccordion">
+                <div class="accordion-body small text-muted">
+                  Orders are confirmed within 2–4 hours and delivered across major Pakistani cities in 2–4 working days. Shipping is a flat PKR 250 nationwide and completely <strong>FREE</strong> on orders above PKR 3,500.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  What is your return, exchange, and cancellation policy?
+                </button>
+              </h3>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#homeFaqAccordion">
+                <div class="accordion-body small text-muted">
+                  Unused sunglasses and frame-only orders can be exchanged or returned within 7 days of delivery in original packaging. For hygiene safety, opened contact lens blisters/vials and custom-cut prescription lenses are non-returnable unless defective upon arrival. Orders may be cancelled free of charge before dispatch.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  Are your contact lenses authentic and safe for sensitive eyes?
+                </button>
+              </h3>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#homeFaqAccordion">
+                <div class="accordion-body small text-muted">
+                  Absolutely. We stock sealed Optiano (Korean-made, FDA &amp; CE certified) and Dahab soft contact lenses along with breathable hydrogel colored collections. Always wash hands before handling and soak lenses in fresh multipurpose solution.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INSTAGRAM & NEWSLETTER BAND ==================== -->
+  <section class="py-5 bg-ok-soft border-top">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <span class="ok-section-eyebrow"><i class="bi bi-instagram me-1"></i> Join Our Community</span>
+          <h3 class="font-serif fw-bold mb-2">Follow <a href="https://www.instagram.com/theoptickart/" target="_blank" rel="noopener">@theoptickart</a> on Instagram</h3>
+          <p class="text-muted small mb-3">
+            See real-life frame try-ons, new lens shade reels, styling drops, and exclusive flash deals first on Instagram.
+          </p>
+          <a href="https://www.instagram.com/theoptickart/" target="_blank" rel="noopener" class="btn btn-ok-primary btn-sm">
+            <i class="bi bi-instagram me-1"></i> Visit @theoptickart
+          </a>
+        </div>
+        <div class="col-lg-6">
+          <div class="bg-white p-4 rounded-4 border shadow-sm">
+            <h6 class="fw-bold mb-1">Get 10% Off Your First Pair</h6>
+            <p class="text-muted small mb-3">Subscribe for new arrivals &amp; eye-care guides — receive code <strong>OPTIC10</strong> immediately.</p>
+            <form id="newsletterForm" class="d-flex gap-2">
+              <input type="email" class="form-control rounded-pill" placeholder="Enter your email address" required>
+              <button type="submit" class="btn btn-ok-primary px-4 flex-shrink-0">Join</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="ok-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <img src="img/logo.jpg" alt="Optic Kart Logo" style="width:52px;height:52px;border-radius:12px;border:2px solid #c8a96a;">
+            <div>
+              <div class="fw-bold text-white fs-5" style="letter-spacing:0.06em;">OPTIC KART</div>
+              <div style="font-size:0.7rem;letter-spacing:0.2em;color:#c8a96a;">THE VISION KART</div>
+            </div>
+          </div>
+          <p class="small mb-3">
+            Your digital destination for UV400 polarized sunglasses, prescription-ready optical frames, and breathable contact lenses across Pakistan.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="https://www.instagram.com/theoptickart/" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm rounded-circle" title="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://wa.me/923308522457" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm rounded-circle" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="tel:+923308522457" class="btn btn-outline-light btn-sm rounded-circle" title="Call Us"><i class="bi bi-telephone"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h6>Shop</h6>
+          <ul class="list-unstyled d-grid gap-2">
+            <li><a href="#shop" class="js-jump-category" data-category="sunglasses">Sunglasses</a></li>
+            <li><a href="#shop" class="js-jump-category" data-category="optical">Optical Frames</a></li>
+            <li><a href="#shop" class="js-jump-category" data-category="lenses">Contact Lenses</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h6>Trust &amp; Policies</h6>
+          <ul class="list-unstyled d-grid gap-2">
+            <li><a href="about.html">Our Story &amp; Operations</a></li>
+            <li><a href="about.html#policies">Delivery &amp; Fulfilment</a></li>
+            <li><a href="about.html#policies">Returns &amp; Cancellation</a></li>
+            <li><a href="about.html#privacy">Privacy &amp; Responsible Use</a></li>
+            <li><a href="#faqs">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h6>Contact Support</h6>
+          <ul class="list-unstyled d-grid gap-2 small">
+            <li><i class="bi bi-whatsapp text-ok-gold me-2"></i><a href="https://wa.me/923308522457" target="_blank" rel="noopener">+92 330 8522457</a></li>
+            <li><i class="bi bi-instagram text-ok-gold me-2"></i><a href="https://www.instagram.com/theoptickart/" target="_blank" rel="noopener">@theoptickart</a></li>
+            <li><i class="bi bi-envelope text-ok-gold me-2"></i>support@theoptickart.pk</li>
+            <li><i class="bi bi-clock text-ok-gold me-2"></i>Mon – Sat: 10:00 AM – 9:00 PM PKT</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ok-footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center text-md-start">
+        <div>&copy; 2026 <strong>Optic Kart — The Vision Kart</strong>. All rights reserved.</div>
+        <div><i class="bi bi-shield-lock me-1"></i>Simulated E-Commerce Checkout Demo &middot; No real payment card details are collected.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== OFFCANVAS SHOPPING CART DRAWER ==================== -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title font-serif fw-bold text-ok-primary" id="cartOffcanvasLabel">
+        <i class="bi bi-bag-check me-2"></i>Your Vision Kart
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="px-3 pt-3">
+      <div class="ok-shipping-bar" id="cartShippingProgress"></div>
+    </div>
+    <div class="offcanvas-body" id="cartDrawerBody">
+      <!-- Populated dynamically by js/app.js -->
+    </div>
+    <div class="border-top p-3 bg-light d-none" id="cartDrawerFooter">
+      <div class="d-flex justify-content-between small mb-1">
+        <span class="text-muted">Subtotal</span>
+        <span class="fw-semibold" id="cartSubtotal">PKR 0</span>
+      </div>
+      <div class="d-flex justify-content-between small mb-2">
+        <span class="text-muted">Delivery</span>
+        <span class="fw-semibold" id="cartShipping">PKR 0</span>
+      </div>
+      <div class="d-flex justify-content-between fw-bold fs-6 border-top pt-2 mb-3">
+        <span>Estimated Total</span>
+        <span class="text-ok-primary" id="cartGrandTotal">PKR 0</span>
+      </div>
+      <a href="checkout.html" class="btn btn-ok-primary w-100">Proceed to Checkout <i class="bi bi-arrow-right ms-1"></i></a>
+    </div>
+  </div>
+
+  <!-- Scripts: jQuery + Bootstrap 5 Bundle + Products + App -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
+

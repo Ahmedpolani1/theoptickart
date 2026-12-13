@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | Optic Kart — The Vision Kart</title>
+  <meta name="description" content="Explore detailed photos, color options, lens upgrades, and specs on Optic Kart — The Vision Kart.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/jpeg" href="img/logo.jpg">
+</head>
+<body>
+
+  <!-- Topbar -->
+  <div class="ok-topbar">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <div><i class="bi bi-truck me-1"></i> Free Nationwide Delivery on orders above <strong>PKR 3,500</strong> &middot; Use code <strong>OPTIC10</strong></div>
+      <div class="d-none d-md-flex align-items-center gap-3">
+        <a href="tel:+923308522457"><i class="bi bi-telephone-fill me-1"></i>+92 330 8522457</a>
+        <a href="https://www.instagram.com/theoptickart/" target="_blank" rel="noopener"><i class="bi bi-instagram me-1"></i>@theoptickart</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top ok-navbar">
+    <div class="container">
+      <a class="navbar-brand ok-brand-wrap" href="index.html">
+        <img src="img/logo.jpg" alt="Optic Kart Logo" class="ok-logo-img">
+        <span class="ok-brand-text">
+          <span class="ok-brand-name">OPTIC KART</span>
+          <span class="ok-brand-tag">The Vision Kart</span>
+        </span>
+      </a>
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <a href="https://www.instagram.com/theoptickart/" target="_blank" rel="noopener" class="ok-icon-btn d-none d-sm-inline-flex" title="Instagram"><i class="bi bi-instagram"></i></a>
+        <button type="button" class="ok-icon-btn" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-label="Open shopping cart">
+          <i class="bi bi-bag"></i>
+          <span class="ok-cart-badge js-cart-count d-none">0</span>
+        </button>
+        <button class="navbar-toggler border-0 ms-1" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse order-lg-2" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="index.html#shop">Shop All</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html?cat=sunglasses#shop">Sunglasses</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html?cat=optical#shop">Optical Frames</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html?cat=lenses#shop">Contact Lenses</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About &amp; Policies</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="bg-white border-bottom py-2">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-0 small">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item"><a href="index.html#shop" id="breadcrumbCategory">Catalogue</a></li>
+          <li class="breadcrumb-item active text-muted" aria-current="page" id="breadcrumbProduct">Loading...</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ==================== DYNAMIC PRODUCT DETAIL ==================== -->
+  <main id="productDetailRoot" class="py-5">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+
+        <!-- Left Column: Multi-Image Slider & Thumbnails -->
+        <div class="col-lg-6">
+          <div class="ok-gallery-stage">
+            <div id="productGalleryCarousel" class="carousel slide" data-bs-ride="false">
+              <div class="carousel-inner">
+                <!-- Populated dynamically by js/app.js -->
+              </div>
+            </div>
+            <span class="ok-zoom-hint"><i class="bi bi-zoom-in me-1"></i>Click to zoom</span>
+            <span class="ok-slide-counter" id="galleryCounter">1 / 1</span>
+          </div>
+
+          <!-- Thumbnail Strip (Synced with Slider & Color Swatches) -->
+          <div class="ok-thumb-strip" id="productThumbStrip" aria-label="Product image thumbnails">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Right Column: Purchase Configuration -->
+        <div class="col-lg-6">
+          <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+            <span class="badge bg-ok-primary rounded-pill px-3 py-2" id="pdBadge">Eyewear</span>
+            <span class="small text-muted fw-semibold" id="pdSku">SKU: OK-000</span>
+          </div>
+
+          <h1 class="font-serif fw-bold mb-2" style="font-size: clamp(1.65rem, 2.8vw, 2.25rem);" id="pdTitle">Product Name</h1>
+
+          <div class="d-flex flex-wrap align-items-center gap-3 mb-3">
+            <div id="pdRating"></div>
+            <span class="text-muted">|</span>
+            <div class="small fw-semibold" id="pdStock"></div>
+          </div>
+
+          <!-- Price Row -->
+          <div class="d-flex align-items-center flex-wrap gap-2 mb-3 pb-3 border-bottom">
+            <span class="fs-2 fw-bold text-ok-primary" id="pdPrice">PKR 0</span>
+            <span class="fs-6 text-muted text-decoration-line-through" id="pdComparePrice"></span>
+            <span class="badge bg-warning text-dark rounded-pill" id="pdSaveBadge"></span>
+          </div>
+
+          <p class="text-muted mb-4" id="pdShortDesc"></p>
+
+          <!-- Color / Shade Variant Selector -->
+          <div class="mb-4">
+            <div class="small fw-bold mb-2">
+              <span id="pdVariantLabel">Select Color:</span>
+              <span class="text-ok-primary ms-1" id="pdSelectedVariantName"></span>
+            </div>
+            <div class="d-flex flex-wrap gap-2" id="pdVariantOptions">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <!-- Lens / Power Configuration -->
+          <div class="mb-4" id="pdLensOptionGroup">
+            <label for="pdLensOption" class="form-label small fw-bold">Choose Lens Package:</label>
+            <select id="pdLensOption" class="form-select rounded-3">
+              <!-- Populated dynamically -->
+            </select>
+          </div>
+
+          <!-- Quantity + Primary Actions -->
+          <div class="d-flex flex-wrap align-items-center gap-3 mb-3">
+            <div class="ok-qty-box">
+              <button type="button" id="pdQtyDec" aria-label="Decrease quantity">−</button>
+              <input type="text" id="pdQtyInput" value="1" readonly aria-label="Quantity">
+              <button type="button" id="pdQtyInc" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" id="pdAddToCartBtn" class="btn btn-ok-primary flex-grow-1 py-2">
+              <i class="bi bi-bag-plus me-2"></i>Add to Cart
+            </button>
+          </div>
+
+          <div class="d-grid d-sm-flex gap-2 mb-4">
+            <button type="button" id="pdBuyNowBtn" class="btn btn-ok-gold flex-grow-1">
+              <i class="bi bi-lightning-charge-fill me-1"></i>Buy Now — Express Checkout
+            </button>
+            <a href="#" id="pdWhatsAppBtn" target="_blank" rel="noopener" class="btn btn-outline-success rounded-pill px-4 fw-semibold d-inline-flex align-items-center justify-content-center gap-2">
+              <i class="bi bi-whatsapp"></i> Order on WhatsApp
+            </a>
+          </div>
+
+          <!-- Mini Trust Guarantees -->
+          <div class="row g-2 p-3 rounded-4 bg-white border small">
+            <div class="col-6 d-flex align-items-center gap-2">
+              <i class="bi bi-truck text-ok-primary fs-5"></i>
+              <span>Free delivery &gt; PKR 3,500</span>
+            </div>
+            <div class="col-6 d-flex align-items-center gap-2">
+              <i class="bi bi-cash-coin text-ok-primary fs-5"></i>
+              <span>Cash on Delivery available</span>
+            </div>
+            <div class="col-6 d-flex align-items-center gap-2">
+              <i class="bi bi-arrow-repeat text-ok-primary fs-5"></i>
+              <span>7-Day Easy Exchange</span>
+            </div>
+            <div class="col-6 d-flex align-items-center gap-2">
+              <i class="bi bi-shield-check text-ok-primary fs-5"></i>
+              <span>Verified Quality Inspection</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== DETAILS / SPECS / POLICIES TABS ==================== -->
+      <div class="mt-5 pt-3">
+        <ul class="nav nav-tabs ok-nav-tabs" id="productInfoTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tabDesc" type="button" role="tab">Description &amp; Highlights</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tabSpecs" type="button" role="tab">Specifications</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tabShipping" type="button" role="tab">Delivery &amp; Returns</button>
+          </li>
+        </ul>
+
+        <div class="tab-content bg-white border border-top-0 rounded-bottom-4 p-4">
+          <div class="tab-pane fade show active" id="tabDesc" role="tabpanel">
+            <p class="text-muted mb-4" id="pdFullDescription"></p>
+            <h6 class="fw-bold text-ok-primary mb-3">Key Highlights</h6>
+            <ul class="list-unstyled small mb-0" id="pdHighlightsList"></ul>
+          </div>
+
+          <div class="tab-pane fade" id="tabSpecs" role="tabpanel">
+            <div class="table-responsive">
+              <table class="table table-bordered align-middle small mb-0">
+                <tbody id="pdSpecsTable"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="tabShipping" role="tabpanel">
+            <div class="row g-4 small text-muted">
+              <div class="col-md-6">
+                <h6 class="fw-bold text-dark">Nationwide Delivery</h6>
+                <p class="mb-2">All orders are dispatched within 24 hours from Karachi and reach major cities across Pakistan in 2–4 working days.</p>
+                <p class="mb-0"><strong>Charges:</strong> PKR 250 flat nationwide &middot; <strong>FREE</strong> on orders above PKR 3,500.</p>
+              </div>
+              <div class="col-md-6">
+                <h6 class="fw-bold text-dark">Returns &amp; Hygiene Care</h6>
+                <p class="mb-2">Unused sunglasses and frame-only orders qualify for a 7-day hassle-free exchange in original packaging.</p>
+                <p class="mb-0">For eye safety, opened contact lens vials/blisters and custom prescription lenses cannot be returned unless defective on arrival.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== RELATED PRODUCTS ==================== -->
+      <section class="mt-5 pt-4">
+        <div class="d-flex justify-content-between align-items-end mb-4">
+          <div>
+            <span class="ok-section-eyebrow">You May Also Like</span>
+            <h2 class="ok-section-title mb-0">Related Eyewear</h2>
+          </div>
+          <a href="index.html#shop" class="btn btn-ok-outline btn-sm">View Full Catalogue</a>
+        </div>
+        <div class="row g-4" id="relatedProductsGrid">
+          <!-- Populated dynamically -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Image Zoom Modal -->
+  <div class="modal fade" id="imageZoomModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 overflow-hidden rounded-4">
+        <div class="modal-header border-0 pb-0">
+          <h6 class="modal-title fw-bold text-ok-primary" id="zoomModalCaption">Product Preview</h6>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center p-3">
+          <img src="" id="zoomModalImg" alt="Zoomed product preview" class="img-fluid rounded-3" style="max-height: 75vh;">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="ok-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <img src="img/logo.jpg" alt="Optic Kart Logo" style="width:52px;height:52px;border-radius:12px;border:2px solid #c8a96a;">
+            <div>
+              <div class="fw-bold text-white fs-5" style="letter-spacing:0.06em;">OPTIC KART</div>
+              <div style="font-size:0.7rem;letter-spacing:0.2em;color:#c8a96a;">THE VISION KART</div>
+            </div>
+          </div>
+          <p class="small">UV400 polarized sunglasses, prescription-ready optical frames, and authentic contact lenses across Pakistan.</p>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled d-grid gap-2">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#shop">Shop All Products</a></li>
+            <li><a href="about.html#policies">Delivery &amp; Returns</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h6>Support</h6>
+          <ul class="list-unstyled d-grid gap-2 small">
+            <li><i class="bi bi-whatsapp text-ok-gold me-2"></i><a href="https://wa.me/923308522457" target="_blank" rel="noopener">+92 330 8522457</a></li>
+            <li><i class="bi bi-instagram text-ok-gold me-2"></i><a href="https://www.instagram.com/theoptickart/" target="_blank" rel="noopener">@theoptickart</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ok-footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <div>&copy; 2026 <strong>Optic Kart — The Vision Kart</strong>. All rights reserved.</div>
+        <div>Simulated E-Commerce Storefront &middot; Safe Sandbox Demo</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Offcanvas -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title font-serif fw-bold text-ok-primary" id="cartOffcanvasLabel"><i class="bi bi-bag-check me-2"></i>Your Vision Kart</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="px-3 pt-3"><div class="ok-shipping-bar" id="cartShippingProgress"></div></div>
+    <div class="offcanvas-body" id="cartDrawerBody"></div>
+    <div class="border-top p-3 bg-light d-none" id="cartDrawerFooter">
+      <div class="d-flex justify-content-between small mb-1"><span class="text-muted">Subtotal</span><span class="fw-semibold" id="cartSubtotal">PKR 0</span></div>
+      <div class="d-flex justify-content-between small mb-2"><span class="text-muted">Delivery</span><span class="fw-semibold" id="cartShipping">PKR 0</span></div>
+      <div class="d-flex justify-content-between fw-bold fs-6 border-top pt-2 mb-3"><span>Estimated Total</span><span class="text-ok-primary" id="cartGrandTotal">PKR 0</span></div>
+      <a href="checkout.html" class="btn btn-ok-primary w-100">Proceed to Checkout <i class="bi bi-arrow-right ms-1"></i></a>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
+

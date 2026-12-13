@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Optic Kart — The Vision Kart</title>
+  <meta name="description" content="Complete your eyewear order with Optic Kart's fast nationwide Cash on Delivery or safe simulated checkout.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/jpeg" href="img/logo.jpg">
+</head>
+<body>
+
+  <!-- Topbar -->
+  <div class="ok-topbar">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <div><i class="bi bi-shield-lock me-1"></i> Safe Simulated Checkout &middot; Free delivery above <strong>PKR 3,500</strong></div>
+      <div class="d-none d-md-flex align-items-center gap-3">
+        <a href="tel:+923308522457"><i class="bi bi-telephone-fill me-1"></i>+92 330 8522457</a>
+        <a href="https://www.instagram.com/theoptickart/" target="_blank" rel="noopener"><i class="bi bi-instagram me-1"></i>@theoptickart</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top ok-navbar">
+    <div class="container">
+      <a class="navbar-brand ok-brand-wrap" href="index.html">
+        <img src="img/logo.jpg" alt="Optic Kart Logo" class="ok-logo-img">
+        <span class="ok-brand-text">
+          <span class="ok-brand-name">OPTIC KART</span>
+          <span class="ok-brand-tag">The Vision Kart</span>
+        </span>
+      </a>
+      <div class="ms-auto">
+        <a href="index.html#shop" class="btn btn-ok-outline btn-sm"><i class="bi bi-arrow-left me-1"></i>Continue Shopping</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+
+      <!-- Checkout Page Header -->
+      <div class="mb-4" id="checkoutHeader">
+        <span class="ok-section-eyebrow">Step 2 of 2</span>
+        <h1 class="ok-section-title mb-1">Complete Your Order</h1>
+        <p class="text-muted small mb-0">
+          <i class="bi bi-info-circle text-ok-primary me-1"></i>
+          <strong>Demo / Sandbox Notice:</strong> This is a simulated checkout experience. No real payment card details are collected or charged.
+        </p>
+      </div>
+
+      <!-- Empty Cart State -->
+      <div class="ok-thankyou-card text-center d-none" id="checkoutEmptyState">
+        <div class="mb-3 text-muted" style="font-size: 3.2rem;"><i class="bi bi-bag-x"></i></div>
+        <h3 class="font-serif fw-bold mb-2">Your Vision Kart is Empty</h3>
+        <p class="text-muted small mb-4">Add your favorite sunglasses, optical frames, or contact lenses to proceed to checkout.</p>
+        <a href="index.html#shop" class="btn btn-ok-primary">Explore Catalogue</a>
+      </div>
+
+      <!-- Main Checkout Form + Summary -->
+      <div class="row g-4" id="checkoutMainRow">
+        <!-- Left: Customer Shipping & Payment Form -->
+        <div class="col-lg-7">
+          <form id="checkoutForm" class="ok-checkout-card needs-validation" novalidate>
+            <h5 class="fw-bold text-ok-primary mb-3"><i class="bi bi-geo-alt me-2"></i>Shipping &amp; Contact Information</h5>
+
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="coFullName" class="form-label small fw-semibold">Full Name *</label>
+                <input type="text" class="form-control" id="coFullName" required placeholder="e.g., Ali Raza">
+                <div class="invalid-feedback">Please enter your full name.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="coPhone" class="form-label small fw-semibold">Mobile / WhatsApp Number *</label>
+                <input type="tel" class="form-control" id="coPhone" required placeholder="03XX-XXXXXXX">
+                <div class="invalid-feedback">Please enter your phone number.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="coEmail" class="form-label small fw-semibold">Email Address *</label>
+                <input type="email" class="form-control" id="coEmail" required placeholder="name@example.com">
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="coCity" class="form-label small fw-semibold">City *</label>
+                <select class="form-select" id="coCity" required>
+                  <option value="" selected disabled>Choose city...</option>
+                  <option>Karachi</option>
+                  <option>Lahore</option>
+                  <option>Islamabad</option>
+                  <option>Rawalpindi</option>
+                  <option>Faisalabad</option>
+                  <option>Multan</option>
+                  <option>Peshawar</option>
+                  <option>Hyderabad</option>
+                  <option>Quetta</option>
+                  <option>Other City (Pakistan)</option>
+                </select>
+                <div class="invalid-feedback">Please select your city.</div>
+              </div>
+              <div class="col-12">
+                <label for="coAddress" class="form-label small fw-semibold">Complete Street Address *</label>
+                <input type="text" class="form-control" id="coAddress" required placeholder="House/Flat #, Street, Sector/Block, Nearest Landmark">
+                <div class="invalid-feedback">Please enter your complete delivery address.</div>
+              </div>
+              <div class="col-12">
+                <label for="coNotes" class="form-label small fw-semibold">Prescription Power / Delivery Notes (Optional)</label>
+                <textarea class="form-control" id="coNotes" rows="2" placeholder="e.g., Right Eye -1.50, Left Eye -1.25, or call before delivery"></textarea>
+              </div>
+            </div>
+
+            <hr class="my-4">
+
+            <h5 class="fw-bold text-ok-primary mb-3"><i class="bi bi-wallet2 me-2"></i>Payment Method</h5>
+            <div class="d-grid gap-2 mb-3">
+              <label class="ok-payment-option active d-flex align-items-start gap-3">
+                <input type="radio" name="paymentMethod" value="Cash on Delivery (COD)" class="form-check-input mt-1" checked>
+                <div>
+                  <div class="fw-bold small">Cash on Delivery (COD) — Recommended</div>
+                  <div class="text-muted" style="font-size: 0.78rem;">Pay cash at your doorstep when your Optic Kart parcel arrives.</div>
+                </div>
+              </label>
+
+              <label class="ok-payment-option d-flex align-items-start gap-3">
+                <input type="radio" name="paymentMethod" value="Sandbox Card" class="form-check-input mt-1">
+                <div>
+                  <div class="fw-bold small">Simulated Sandbox Payment (Test Mode)</div>
+                  <div class="text-muted" style="font-size: 0.78rem;">Instant simulated confirmation without entering any real card or bank details.</div>
+                </div>
+              </label>
+            </div>
+
+            <div class="alert alert-success small d-none" id="sandboxNoticeBox">
+              <i class="bi bi-shield-check me-1"></i> <strong>Sandbox Mode Active:</strong> Clicking "Place Order" will simulate an approved test payment safely without asking for card credentials.
+            </div>
+
+            <div class="form-check mb-4">
+              <input class="form-check-input" type="checkbox" id="coAgreeTerms" required>
+              <label class="form-check-label small text-muted" for="coAgreeTerms">
+                I agree to Optic Kart's <a href="about.html#policies" target="_blank">Delivery, Returns &amp; Cancellation Terms</a> and understand this is a simulated checkout.
+              </label>
+              <div class="invalid-feedback">Please confirm before placing your order.</div>
+            </div>
+
+            <button type="submit" class="btn btn-ok-primary btn-lg w-100">
+              <i class="bi bi-check2-circle me-2"></i>Place Order Now
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Order Summary -->
+        <div class="col-lg-5">
+          <div class="ok-checkout-card sticky-lg-top" style="top: 95px;">
+            <h5 class="fw-bold text-ok-primary mb-3"><i class="bi bi-receipt me-2"></i>Order Summary</h5>
+            <div id="coSummaryItems" class="mb-3">
+              <!-- Populated dynamically -->
+            </div>
+
+            <!-- Promo Code -->
+            <div class="mb-3">
+              <label for="promoCodeInput" class="form-label small fw-semibold">Have a Promo Code?</label>
+              <div class="input-group input-group-sm">
+                <input type="text" class="form-control" id="promoCodeInput" placeholder="Try OPTIC10">
+                <button type="button" class="btn btn-ok-outline px-3" id="applyPromoBtn">Apply</button>
+              </div>
+              <div class="small mt-1" id="promoFeedback"></div>
+            </div>
+
+            <div class="border-top pt-3 small d-grid gap-2">
+              <div class="d-flex justify-content-between">
+                <span class="text-muted">Subtotal</span>
+                <span class="fw-semibold" id="coSubtotal">PKR 0</span>
+              </div>
+              <div class="d-flex justify-content-between text-success d-none" id="coDiscountRow">
+                <span id="coDiscountLabel">Promo Discount</span>
+                <span class="fw-bold" id="coDiscount">-PKR 0</span>
+              </div>
+              <div class="d-flex justify-content-between">
+                <span class="text-muted">Nationwide Delivery</span>
+                <span class="fw-semibold" id="coShipping">PKR 0</span>
+              </div>
+              <div class="d-flex justify-content-between fs-5 fw-bold border-top pt-2 mt-1">
+                <span>Total Payable</span>
+                <span class="text-ok-primary" id="coGrandTotal">PKR 0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== THANK YOU / ORDER CONFIRMED VIEW ==================== -->
+      <section class="d-none py-3" id="thankYouSection" aria-live="polite">
+        <div class="ok-thankyou-card text-center">
+          <div class="ok-check-circle">
+            <i class="bi bi-check-lg"></i>
+          </div>
+          <span class="badge bg-ok-soft text-ok-primary rounded-pill px-3 py-2 mb-2">Simulated Order Confirmed</span>
+          <h2 class="font-serif fw-bold mb-2">Thank You, <span id="tyCustomerName">Valued Customer</span>!</h2>
+          <p class="text-muted mb-4">
+            We've received your Optic Kart order! Our team will verify your details shortly and dispatch your eyewear within 24 hours (estimated delivery: <strong>2–4 working days</strong>).
+          </p>
+
+          <div class="p-4 rounded-4 bg-light border text-start mb-4">
+            <div class="d-flex flex-wrap justify-content-between align-items-center pb-3 mb-3 border-bottom">
+              <div>
+                <div class="text-muted small">Order Reference Number</div>
+                <div class="fs-5 fw-bold text-ok-primary" id="tyOrderId">OK-2026-0000</div>
+              </div>
+              <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-2 rounded-pill">
+                <i class="bi bi-clock me-1"></i>Processing
+              </span>
+            </div>
+
+            <div class="small mb-3">
+              <div class="fw-bold text-dark mb-1">Delivery Details:</div>
+              <div id="tyDeliveryInfo" class="text-muted"></div>
+            </div>
+
+            <div class="fw-bold small text-dark mb-1">Ordered Items:</div>
+            <div id="tyOrderItems" class="mb-3"></div>
+
+            <div class="d-flex justify-content-between fw-bold fs-6 pt-2">
+              <span>Total Amount</span>
+              <span class="text-ok-primary" id="tyTotalPaid">PKR 0</span>
+            </div>
+          </div>
+
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="#" id="tyWhatsAppConfirm" target="_blank" rel="noopener" class="btn btn-success rounded-pill px-4 fw-semibold">
+              <i class="bi bi-whatsapp me-2"></i>Send Order Copy on WhatsApp
+            </a>
+            <a href="index.html" class="btn btn-ok-primary">
+              <i class="bi bi-house me-1"></i>Back to Home
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="ok-footer mt-5">
+    <div class="container">
+      <div class="ok-footer-bottom mt-0 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <div>&copy; 2026 <strong>Optic Kart — The Vision Kart</strong> &middot; Support: <a href="https://wa.me/923308522457" target="_blank" rel="noopener">+92 330 8522457</a></div>
+        <div>Simulated Sandbox Checkout &middot; No real card credentials collected</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
+
